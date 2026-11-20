@@ -1,0 +1,25 @@
+Lesson Twelve. Agile in practice: sprints, backlog, and the board.
+
+Earlier we met agile as a family; here's enough of the most popular flavour, Scrum, to actually use — plus Kanban, its simpler cousin. Even on a predictive project like our move, the uncertain parts, like designing the new floor layout with the teams, benefit from working this way.
+
+Scrum runs in short, fixed cycles called sprints, commonly two weeks. The work lives in a product backlog — a single, prioritised list of everything that might be done, with the most valuable items on top. The person who owns and orders that list is the Product Owner; they decide what gets done, and in what order. The team that does the work are the Developers, in the general sense — the doers. And the Scrum Master is a servant-leader who keeps the process healthy and clears obstacles — notably not a traditional boss.
+
+Each sprint has a rhythm of four events. Sprint planning, at the start: the team pulls the top backlog items it can commit to this sprint. The daily scrum, or stand-up: a fifteen-minute daily sync — what I did, what I'll do, what's blocking me; short, same time, standing up so it stays short. The sprint review, at the end: show the working result to stakeholders and get feedback. And the retrospective: the team privately reflects on what went well and what to improve next sprint. That retrospective is the engine of continuous improvement — don't skip it.
+
+The magic of sprints is the feedback loop. Every couple of weeks you have something real to show and learn from, so you course-correct constantly, instead of discovering at the end that you built the wrong thing.
+
+Kanban is even simpler, and it pairs with anything. You visualise all the work on a board with columns — classically To Do, Doing, and Done — and you move cards left to right. Its one big idea is the work-in-progress limit: cap how many items can be in the "Doing" column at once. It sounds minor, and it's transformative, because it exposes a universal truth: starting work is easy, and finishing is what matters. Limit work-in-progress and things actually get finished, instead of everything being eighty percent done forever.
+
+You don't have to "be agile" or "be waterfall" — use the bit that fits. A simple Kanban board for the whole move, plus short sprints for the fuzzy design work, is a perfectly good hybrid.
+
+For your exercise: take one uncertain part of your project and sketch a mini-backlog — list the work items, ordered most-valuable first. Then draw a Kanban board — To Do, Doing, Done — with a work-in-progress limit on "Doing", and place your items. Notice how the limit forces you to finish before you start.
+
+Now, three quick questions.
+
+One. What is a sprint, and what's its main benefit? ... A short fixed cycle delivering a usable increment — giving a fast feedback loop so you course-correct early.
+
+Two. Who owns and prioritises the product backlog? ... The Product Owner.
+
+Three. What does a Kanban work-in-progress limit do? ... It caps how many items are in progress, forcing the team to finish work before starting more.
+
+Next module: monitoring and control — knowing whether you're really on track.

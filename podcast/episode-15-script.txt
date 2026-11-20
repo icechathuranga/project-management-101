@@ -1,0 +1,25 @@
+Lesson Fifteen. Closing the project: handover and lessons learned.
+
+Projects rarely end; they fizzle. The deliverable is basically done, everyone drifts to the next thing, and the project just stops — loose ends dangling, nobody formally told it's over. Closing deliberately is a small discipline with a big payoff. Four pieces.
+
+First, formal acceptance. Get the sponsor, or the customer, to agree, in writing, that the deliverables meet the acceptance criteria you set back in the planning module. This is the moment "done" becomes official. Walk the finished office with a snag list — the punch-list of small defects — fix the snags, and get the sign-off. Without it, projects drag on through an endless tail of "just one more thing".
+
+Second, handover to operations. The project is temporary; what it built lives on. So hand the result cleanly to the people who'll run it: facilities get the building manuals and warranties, I T gets the network documentation, staff get their desk assignments and the new-office guide. A deliverable nobody knows how to run isn't finished. Move from "project" to business-as-usual on purpose.
+
+Third, lessons learned. This is the step almost everyone skips, and it's the one that makes your next project better. Gather the team, and ideally key stakeholders, and ask three honest questions: what went well, so we repeat it? What didn't, so we fix it? And what would we do differently? Write it down somewhere the next project manager will actually find it. Organisations that capture and reuse lessons get visibly better at projects; those that don't repeat the same avoidable mistakes forever. Do it even on a project of one — you are the next project manager.
+
+Fourth, release and celebrate. Formally release the team and resources — close the budget, end the contracts — and, genuinely, mark the finish. Recognising people's work isn't fluff; it's how you build a team that wants to be on your next project. A thank-you and a moment to breathe costs nothing and pays back for years.
+
+Here's the closing mindset. Starting is exciting and gets all the attention; finishing is unglamorous and gets skipped. But the close is where you bank the benefit, free your people cleanly, and get smarter for next time. A project that's "basically done" for three months is a project that was never closed. Finish on purpose.
+
+For your exercise: for a project you've done, even a personal one, capture three things that went well, three that didn't, and one change for next time. Then list what a clean handover would include for your current project.
+
+Now, three quick questions.
+
+One. What makes "done" official at close? ... Formal acceptance — written sign-off that deliverables meet the agreed acceptance criteria.
+
+Two. Why do lessons learned matter, and when are they usually skipped? ... They make the next project better; they're skipped because people rush to the next thing — so capture them deliberately.
+
+Three. What is handover to operations? ... Passing the finished result, with its documentation, to the people who'll run it day to day.
+
+Next: how to choose the right approach, and your whole toolkit on one page.

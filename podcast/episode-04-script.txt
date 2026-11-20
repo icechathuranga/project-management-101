@@ -1,0 +1,25 @@
+Lesson Four. Stakeholders and communication.
+
+A stakeholder is anyone affected by your project, or who can affect it — sponsors, the team, the people who'll use the result, departments next door, suppliers, sometimes customers or regulators. And here's the hard truth behind most "failed" projects: they didn't fail on the schedule, they failed on the people. Someone important was surprised, ignored, or never asked — and withdrew support at the worst moment. Managing stakeholders well is not soft stuff. It's core project management.
+
+Three steps: identify, analyse, and plan to communicate.
+
+Identify. Brainstorm everyone touched by the move: every department head, I T, facilities, H R, the reception team, the landlord, the fit-out contractor, and — easy to forget — the staff themselves, and the cleaner whose routine changes. List them in a stakeholder register.
+
+Analyse. Not everyone needs the same attention. The classic tool is the power-interest grid, popularised by Aubrey Mendelow. You place each stakeholder by how much power they have over the project and how much interest they have in it. Four boxes, four strategies. High power, high interest — manage closely; these are your key players, like the sponsor and department heads. High power, low interest — keep satisfied; don't surprise them, but don't overload them, like a busy finance chief. Low power, high interest — keep informed; the staff whose desks are moving, tell them, and often. And low power, low interest — just monitor, with minimal effort. This stops you spending all your energy on the loudest voice while neglecting the quiet person who can sink you.
+
+Plan to communicate. Turn that grid into a simple communications plan: for each group, what they need to hear, how often, and in what channel. The sponsor gets a short status email weekly. Department heads get a fortnightly meeting. All staff get a monthly update, plus a countdown as move-day nears. The contractor gets a weekly site call. Match the frequency and the formality to the grid — "manage closely" gets rich, frequent, two-way contact; "monitor" gets a glance.
+
+And one principle underpins all of it: no surprises. Stakeholders forgive bad news far more readily than they forgive being blindsided. A risk flagged early is managing; the same risk sprung at the last minute is a crisis. Over-communicate, especially upward.
+
+For your exercise: list at least eight stakeholders for your project — push past the obvious; who's quietly affected? Place each on the power-interest grid. Then write a one-line communications plan for your "manage closely" and "keep informed" groups: what, how often, which channel.
+
+Now, three quick questions.
+
+One. What most often causes projects to fail? ... People and stakeholder issues — someone important surprised or ignored — more than schedule mechanics.
+
+Two. A stakeholder has high power but low interest. What's the strategy? ... Keep them satisfied — don't surprise them, but don't overload them either.
+
+Three. What's the "no surprises" principle? ... Tell stakeholders bad news, and risks, early and often; being blindsided is what breaks trust.
+
+Next module is the biggest — Plan: scope, schedule and budget.

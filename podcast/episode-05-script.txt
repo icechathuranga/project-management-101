@@ -1,0 +1,23 @@
+Lesson Five. Scope and the Work Breakdown Structure.
+
+Scope is the total of all the work needed to deliver the project — no more, no less. The charter sketched it; now you make it concrete, because "move the office" is far too big to plan or estimate as one lump. The tool for breaking it down is the Work Breakdown Structure, usually just called the W B S.
+
+A W B S is simply the project chopped into smaller and smaller pieces, like an org chart of work. You start with the whole project at the top, break it into major deliverables — the big nouns you'll produce — and break each of those into work packages, chunks small enough to estimate and assign. For the office move, the top-level deliverables might be: Premises, I T and telecoms, Facilities, The Move itself, and People and communications. Then Premises breaks down into shortlist and view buildings, negotiate and sign the lease, and fit-out design and build. And so on, each branch into work packages.
+
+Two rules make a W B S trustworthy. The hundred-percent rule: the children must add up to all of the parent — no missing work, no extra. And it captures deliverables, not actions, at the upper levels — nouns like "network and cabling", not "do the cabling". You stop breaking down when a package is small enough to estimate confidently and hand to one owner; a rough guide is work you could estimate within a day or two, or that fits in one reporting period.
+
+Why bother? Because the W B S is the backbone everything else hangs on. You estimate per package, schedule per package, budget per package, and assign per package. A vague scope can't be estimated or tracked; a W B S turns an overwhelming project into a checklist of knowable chunks.
+
+It's also your best defence against the project manager's constant enemy: scope creep. Scope creep is the slow, unmanaged expansion of scope. "While we're moving, could we also redo the kitchen? And add a gym? And new laptops for everyone?" Each sounds small; together they blow the budget and the date. Scope creep is rarely one big decision — it's a hundred reasonable-sounding yeses nobody tracked. The cure isn't to say no to everything; it's to run changes through a conscious process, measured against the scope you wrote down. You can only defend a boundary you've drawn.
+
+For your exercise: break your project into four to six major deliverables, then break each into work packages. Check the hundred-percent rule at each level: do the children cover all of the parent? You've just made an overwhelming project estimable.
+
+Now, three quick questions.
+
+One. What is a W B S, and what does it break the project into? ... A hierarchical breakdown of the project into deliverables and small work packages.
+
+Two. What does the hundred-percent rule require? ... The children of each node add up to all of the parent — no missing or extra work.
+
+Three. What is scope creep, and how do you control it? ... Unmanaged scope growth from many small additions; control it by running changes through a conscious process against the agreed scope.
+
+Next: turning that work into a schedule, with dependencies and the critical path.

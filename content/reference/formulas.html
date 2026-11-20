@@ -1,0 +1,28 @@
+<h1>Cheat Sheet — Key Formulas</h1>
+<blockquote><p>The handful of numbers a 101 project manager actually uses — estimating and earned value — each with a worked example. You rarely need more than these.</p></blockquote>
+<h3>Estimating</h3>
+<div class="table-wrap"><table><thead><tr><th>Technique</th><th>Formula / method</th><th>Use when</th></tr></thead><tbody>
+<tr><td><strong>Analogous</strong></td><td>“Like last time” — scale a past project's actuals</td><td>Very early, rough ballpark</td></tr>
+<tr><td><strong>Bottom-up</strong></td><td>Sum the estimates of every work package</td><td>You have a WBS; want accuracy</td></tr>
+<tr><td><strong>Three-point (PERT)</strong></td><td>(O + 4M + P) ÷ 6</td><td>Anything uncertain — builds in realism</td></tr>
+</tbody></table></div>
+<p><strong>Three-point example:</strong> fit-out — Optimistic 3 weeks, Most-likely 4, Pessimistic 8. Estimate = (3 + 4×4 + 8) ÷ 6 = 27 ÷ 6 = <strong>4.5 weeks</strong> (note how the long tail pulls it above the gut "4").</p>
+<h3>Earned Value (EVM)</h3>
+<p>Three measures at a point in time:</p>
+<ul>
+<li><strong>PV — Planned Value</strong>: budgeted cost of work <em>planned</em> by now.</li>
+<li><strong>EV — Earned Value</strong>: budgeted cost of work <em>actually done</em> by now.</li>
+<li><strong>AC — Actual Cost</strong>: what you've actually <em>spent</em> by now.</li>
+</ul>
+<div class="table-wrap"><table><thead><tr><th>Metric</th><th>Formula</th><th>Reading</th></tr></thead><tbody>
+<tr><td><strong>Schedule Variance (SV)</strong></td><td>EV − PV</td><td>Negative = behind schedule</td></tr>
+<tr><td><strong>Cost Variance (CV)</strong></td><td>EV − AC</td><td>Negative = over budget</td></tr>
+<tr><td><strong>Schedule Perf. Index (SPI)</strong></td><td>EV ÷ PV</td><td>&lt; 1 = behind · &gt; 1 = ahead</td></tr>
+<tr><td><strong>Cost Perf. Index (CPI)</strong></td><td>EV ÷ AC</td><td>&lt; 1 = over budget · &gt; 1 = under</td></tr>
+</tbody></table></div>
+<p><strong>Worked example (end of week 4):</strong> PV = 50,000, EV = 45,000, AC = 52,000.</p>
+<ul>
+<li>SPI = 45,000 ÷ 50,000 = <strong>0.90</strong> → slightly behind schedule.</li>
+<li>CPI = 45,000 ÷ 52,000 = <strong>0.87</strong> → over budget (0.87 of value per unit spent).</li>
+</ul>
+<p><strong>The one thing to remember:</strong> money spent is not progress. EV measures work <em>done</em>, which is why it catches trouble a plain budget check misses.</p>

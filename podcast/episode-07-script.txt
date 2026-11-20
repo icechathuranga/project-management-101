@@ -1,0 +1,29 @@
+Lesson Seven. Estimating, resources, and the budget.
+
+A schedule and a budget are only as good as the estimates under them — and estimating is where optimism quietly wrecks projects. A few honest techniques.
+
+Analogous estimating: "the last office move took about three months, so this will too." Fast and rough; good for an early ballpark. Bottom-up estimating: estimate each work package and add them up. Slower, far more accurate — and this is exactly why the W B S mattered. And three-point estimating, for anything uncertain: estimate an optimistic case, a most-likely case, and a pessimistic case, then take a weighted average — optimistic, plus four times most-likely, plus pessimistic, all divided by six. That drags you out of wishful single numbers and builds in realism. For example: optimistic three weeks, most-likely four, pessimistic eight. Three, plus four times four which is sixteen, plus eight, is twenty-seven; divided by six is four and a half weeks. Notice how the long tail pulls it above the gut feeling of four.
+
+Two habits separate good estimators from burned ones. Ask the people who'll do the work — they estimate better than you, and they'll own a number they helped set. And estimate effort and duration separately. A task that's two days of effort might take a week of calendar time, because the person is only half-available and waits on a reply. Confusing the two is the classic rookie error.
+
+Resources are the people and things you need. Map each work package to an owner, and sanity-check that nobody's assigned two full-time jobs in the same week. On a small project that's just a glance down your task list asking, "can these people actually do all this at once?"
+
+Now the budget. Build it bottom-up from the W B S: cost each work package — labour, materials, services — and add them up. Then add two cushions. A contingency reserve for the known risks — the known unknowns, like the fit-out possibly needing extra electrical work. And senior leaders may hold a management reserve for the truly unforeseen. The sum becomes your cost baseline — the approved budget you'll measure actual spending against for the rest of the project.
+
+For our move, the lines might be: lease and legal, eight thousand; fit-out design and build, sixty thousand — the biggest line, so get three quotes; I T and network, eighteen thousand; furniture and facilities, twelve thousand; removal and move, six thousand. That subtotals to a hundred and four thousand. Add ten percent contingency, about ten thousand four hundred, and your cost baseline is roughly a hundred and fourteen thousand. The amounts are in your own currency — the method is what matters.
+
+That baseline is gold later. In the monitoring module you'll compare what you've actually spent against what you planned to have spent, and know early whether you're heading over.
+
+A word on honesty: every number here is a forecast, and forecasts are wrong. The goal isn't a perfect plan — it's an honest one, with the uncertainty made visible, through three-point estimates and a named contingency, rather than hidden in silent padding. An honest plan you can manage beats a confident plan that quietly lies.
+
+For your exercise: estimate each major work package bottom-up, add a justified contingency, and total it into a baseline. For your most uncertain task, do a three-point estimate and compare it to your gut single number.
+
+Now, three quick questions.
+
+One. Why estimate effort and duration separately? ... Because a task's work hours can be far less than the calendar time it takes if people are part-available or waiting.
+
+Two. What's the three-point estimate formula, roughly? ... Optimistic, plus four times most-likely, plus pessimistic, divided by six.
+
+Three. What is the cost baseline used for? ... It's the approved budget you compare actual spending against, to spot overruns early.
+
+Next module: risk and quality — thinking about what could go wrong before it does.

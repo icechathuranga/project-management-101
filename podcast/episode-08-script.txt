@@ -1,0 +1,25 @@
+Lesson Eight. Risk management and the risk register.
+
+A risk is something uncertain that might happen, and would affect the project if it did. The word that matters is "might" — a risk hasn't happened yet. When it does happen, it's no longer a risk; it's an issue, and you deal with it in the moment. Risk management is about the future; issue management is about the present. Most risks are threats, but a few are opportunities — a risk can be good, too.
+
+Amateur project managers hope for the best. Professionals write down what could go wrong and decide, calmly and in advance, what they'll do about it. The tool is the risk register — a living list, and one of the most valuable documents you'll keep.
+
+For each risk, capture a few things. First, the risk itself, stated as cause, then event, then effect: "If the fit-out contractor is delayed, the build finishes late, so move-in slips past the lease start." That structure forces clear thinking — vague risks like "things might go wrong with the builder" can't be managed. Then probability — how likely. Then impact — how bad if it happens. Then a score — probability times impact — to rank them. This is the heart of it: the score stops you fussing over unlikely trivia while ignoring the likely catastrophe. And finally, a response, with an owner.
+
+There are four classic response strategies for a threat; remember them, they're the whole toolkit. Avoid — remove the risk by changing the plan so it can't happen; for example, sign the new lease with a start date two weeks after the fit-out is due, so a short slip can't strand you. Mitigate — reduce the probability or the impact; weekly site inspections to catch delays early, and a penalty clause in the contract. Transfer — give the risk to someone better placed to carry it; insurance for move-day damage, or a fixed-price contract so overruns are the vendor's problem. And accept — consciously live with it, maybe holding a little contingency; minor paint touch-ups might slip a day, and that's fine.
+
+The discipline is: identify risks with the team early, rank them by score, write a response for the top ones, give each an owner, and then — crucially — revisit the register regularly. A risk register written once and filed away is theatre. A living one, reviewed at every status meeting, is how you stop tomorrow's crisis today. And fund your responses from the contingency reserve you built into the budget — that's exactly what it's for.
+
+Here's the mindset shift. New managers treat risks as bad news to avoid mentioning. Good ones treat the risk register as a source of calm: "yes, that could happen — here's our plan if it does." Naming a risk doesn't make it more likely; it makes it manageable. The scariest risks are the ones nobody said out loud.
+
+For your exercise: brainstorm at least six risks for your project, each as cause, event, effect. Rate probability and impact, score and rank them, and write a response — avoid, mitigate, transfer, or accept — plus an owner, for your top three. There's a sample register in the datasets folder.
+
+Now, three quick questions.
+
+One. What's the difference between a risk and an issue? ... A risk might happen, in the future; an issue has happened, in the present, and is dealt with now.
+
+Two. How do you decide which risks to focus on? ... Rank by probability times impact; respond to the highest scores first.
+
+Three. Name the four threat-response strategies. ... Avoid, mitigate, transfer, and accept.
+
+Next: quality and procurement — defining what good looks like, and buying outside help safely.

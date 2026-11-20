@@ -1,0 +1,23 @@
+Lesson Three. The business case and the project charter.
+
+Before a project starts, two questions deserve a real answer: why are we doing this, and is it worth it? The business case answers them. It needn't be long — often a page — but it should state the problem or opportunity, the options you considered including doing nothing, the recommended option, the expected benefit, and the rough cost. The point is to make the decision to invest a conscious one. For our move: the current office is over capacity and the lease ends in ten months; relocating to a larger space cuts cost-per-head and supports hiring; estimated cost this, expected annual saving that, payback within two years.
+
+Once someone with authority agrees, you write the project charter — the single most important document in initiation. The charter is a short, one-page agreement that authorises the project and names its boundaries. Crucially, it's approved by the sponsor — the senior person who owns the budget and wants the benefit. That approval matters: it's what gives the project manager the authority to pull people and spend money. A project without a sponsor is a hobby.
+
+A good charter fits on a page and answers a few things. Why — the business case in a sentence. The objective — what done looks like, measurably; make it SMART, which stands for Specific, Measurable, Achievable, Relevant, and Time-bound. The scope, in and out — the two most valuable columns you'll ever write: what this project will deliver, and, explicitly, what it won't. The key deliverables and milestones. The rough budget and timeline — ranges are fine this early. The sponsor, the project manager, and key roles. And the top risks and assumptions.
+
+Why is that "out of scope" line so powerful? Because most project pain comes from fuzzy edges. If the charter says "this project moves us to the new office; it does not include new furniture or an I T upgrade", then when someone asks for new standing desks in month three, you have a calm, pre-agreed answer: "that's out of scope — shall we raise it as a change?" Writing down what you're not doing prevents half the arguments you'd otherwise have.
+
+Here's our move's charter in miniature. Objective: all eighty staff working from the new Riverside office by the thirtieth of June, with zero days of downtime. In scope: the lease, the fit-out, I T and network, the physical move, and staff communications. Out of scope: new furniture, hiring, and a phone-system upgrade. Sponsor: the chief operating officer. Top risk: the fit-out running past the lease start.
+
+For your exercise: draft a one-page charter for your project. Spend the most effort on two things — a SMART objective, and the out-of-scope column. Then ask: who would need to approve this to make it real? That's your sponsor.
+
+Now, three quick questions.
+
+One. What does the sponsor's approval of the charter give the project manager? ... Authority — to pull people and spend budget. No sponsor, no real project.
+
+Two. Why is an explicit "out of scope" list so valuable? ... It prevents scope arguments later; new requests get a calm, pre-agreed answer.
+
+Three. What makes an objective SMART? ... Specific, Measurable, Achievable, Relevant, Time-bound.
+
+Next: stakeholders, and how to communicate with them.

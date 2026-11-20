@@ -1,0 +1,23 @@
+Lesson Fourteen. Change control and issues.
+
+No plan survives contact with reality. Requirements shift, something gets discovered, a stakeholder wants more. The mark of a professional isn't a project with no changes — it's a project where changes are handled consciously, instead of just absorbed. That process is change control, and it's your defence against scope creep.
+
+The idea is simple: any significant change to scope, schedule or budget goes through a small, deliberate loop, rather than a quiet "sure, we'll squeeze it in". First, capture the change request — who asked, what they want, why. Second — and this is the crucial step — assess the impact. What would this do to scope, schedule, cost, quality and risk? Remember the iron triangle: a "small" addition is never free. "Adding a new kitchen will cost fifteen thousand and push move-in by ten days." Third, decide — the right authority approves, rejects, or defers it. On a big project that's a change control board; on a small one, the sponsor. The project manager doesn't just absorb it silently. Fourth, update the baselines if it's approved, so the plan, schedule and budget now officially reflect the change. An approved change isn't scope creep; an untracked one is. And fifth, record it in the change log, so there's a trail of what changed, when, and who approved it.
+
+This process is quietly powerful because it makes the trade-offs visible to the person who owns them. When the sponsor sees "yes, we can add the kitchen — here's the cost and the delay", they make an informed choice. Half the time, seeing the real cost, they say "not now". The project manager's line is never a flat no; it's "yes, and here's the impact — do you want to approve it?" That turns you from the person who blocks things into the person who makes the cost of decisions clear.
+
+Alongside changes, run a simple issue log for problems happening now — remember, a risk that came true is an issue. Each issue gets an owner, a target date, and a status, so nothing falls through the cracks. The discipline is the same as risks: write it down, own it, track it to closure. What gets logged gets handled; what's only in someone's head gets forgotten until it's a crisis.
+
+And protect the baseline. The baseline is the agreement everyone signed up to. Change control is how you keep it true — either you honour the plan, or you consciously, visibly change the plan. What you never do is let the real project silently drift away from the documented one, because then you've lost the ability to say whether you're on track at all.
+
+For your exercise: invent two plausible change requests for your project, and run each through the loop — capture it, assess its impact on scope, time and cost, and decide, with a one-line reason. Notice how assessing the impact changes the decision.
+
+Now, three quick questions.
+
+One. What's the crucial step in handling a change request? ... Assessing its impact on scope, schedule, cost, quality and risk before anyone decides.
+
+Two. Is an approved, baselined change "scope creep"? ... No — scope creep is untracked, unmanaged change; a consciously approved and baselined change is fine.
+
+Three. What should the project manager say to a change request, instead of "no"? ... "Yes, and here's the impact on time and cost — do you want to approve it?"
+
+Last module: closing well, and pulling the whole craft together.

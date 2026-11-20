@@ -1,0 +1,23 @@
+Lesson Sixteen. Choosing your approach, and the project manager's toolkit.
+
+A beginner learns the tools; a pro knows which to use, and how much process a given project deserves. Two judgements make the difference.
+
+First, match the approach to the project. The big choice — predictive, agile, or hybrid — comes down to how clear and stable the requirements are. If the work is well understood, stable, and defined up front — a move, an event, a building — lean predictive, or waterfall: you can plan it fully, so plan it and execute. If the work is fuzzy, exploratory, and likely to change — a new product, most software — lean agile: short cycles plus feedback beat a big plan that'll be wrong. And if it's a mix, which most real projects are, go hybrid: predictive for the known parts, agile for the uncertain parts.
+
+Second, and just as important: right-size the process. How much project management should you apply? A two-person, two-week project does not need a change control board and an earned-value system — that's process for its own sake, and it'll strangle a small effort. A two-year, fifty-person, high-risk project needs real rigour. The skill is scaling the ceremony to the stakes. Ask: how big, how risky, how many people, how costly if it goes wrong? Apply enough process to control that — and no more. Over-processing a small project and under-processing a big one are both classic failures.
+
+And now you have a complete, phase-by-phase toolkit. In Initiate: the business case, the project charter, and the stakeholder map with its power-interest grid. In Plan: the work breakdown structure, the schedule and critical path, the budget, the risk register, and acceptance criteria. In Execute: the kickoff, the R A C I, sprints or Kanban, and good meetings. In Monitor: the status report with its traffic light, earned value, and the change and issue logs. And in Close: acceptance, handover, and lessons learned.
+
+Here's the meta-skill: project management is judgement, not paperwork. The templates are servants — use the ones the project needs, at the depth the stakes justify, and spend the time you save on the thing that actually determines success: the people.
+
+For your exercise: for your project, decide and justify — predictive, agile, or hybrid? And right-size it: which tools from the toolkit does this project genuinely need, and which would be overkill? Draft the whole thing on one page; thin spots show where to think more.
+
+Now, three quick questions.
+
+One. What's the main factor in choosing predictive versus agile? ... How clear and stable the requirements are — stable favours predictive, changing favours agile.
+
+Two. Why not apply full project-management rigour to every project? ... Process should scale to the stakes; over-processing a small project strangles it.
+
+Three. Is project management mostly judgement, or paperwork? ... Judgement — the templates serve the project; the people determine success.
+
+One lesson to go: run a whole project, end to end.

@@ -1,0 +1,27 @@
+Lesson Thirteen. Tracking progress: baselines, milestones, and earned value.
+
+To control a project you need a reference to compare against: the baseline — the approved scope, schedule and budget you set while planning. Monitoring is simply, over and over: plan versus actual. Where are we against where we said we'd be? Without a baseline, "are we on track?" has no answer — on track to what?
+
+The simplest tracking is by milestones: did we hit "lease signed", "fit-out complete", "network live" on their dates? Milestones are binary and visible, which makes them great for reporting. But milestones alone can mislead — you can be hitting early milestones while quietly burning too much money.
+
+That's why there's a smarter technique that tracks schedule and cost together: Earned Value Management. It sounds intimidating; the core is three numbers and two ratios, and it answers the two questions every sponsor asks — are we behind, and are we over budget — with evidence instead of gut feel.
+
+The three numbers, at any point in time. Planned Value: the budgeted cost of the work you planned to have done by now. Earned Value: the budgeted cost of the work you've actually done by now — and here's the key trick, value is earned by completing work, not by spending money. And Actual Cost: what you've actually spent so far.
+
+From those, two plain-English verdicts. The Schedule Performance Index is earned value divided by planned value: above one means ahead of schedule, below one means behind. The Cost Performance Index is earned value divided by actual cost: above one means under budget, below one means over.
+
+Here's a worked example. Say the move was budgeted at a hundred and fourteen thousand over nine weeks. At the end of week four, you planned to have completed work worth fifty thousand — that's planned value. You've actually completed work worth forty-five thousand — earned value — but you spent fifty-two thousand doing it — actual cost. So the schedule index is forty-five over fifty, which is zero point nine — you've done only ninety percent of the planned work, slightly behind. And the cost index is forty-five over fifty-two, about zero point eight-seven — every unit spent is returning only eighty-seven percent of value, so you're over budget. Two numbers, and you know — early, in week four, not week eight — that the fit-out is running both late and hot, and you can act while it's still cheap to fix.
+
+You don't need earned value on a tiny project; milestones and a budget-burn check are enough. But understanding it changes how you read any project. And here's its core insight: spending money is not progress. A project can be fifty percent of the budget spent and only thirty percent done — which feels fine on a bank statement and is actually a disaster. Earned value separates money spent from work accomplished, which is why it catches trouble a simple budget check misses.
+
+For your exercise: pick a check-point and work out planned value, earned value and actual cost, then the two indices. Write the one-sentence verdict a sponsor would want: "As of week X, we are ahead or behind schedule, and under or over budget, because…"
+
+Now, three quick questions.
+
+One. What does earned value measure? ... The budgeted value of the work actually completed — value earned by doing work, not by spending.
+
+Two. The cost performance index is zero point eight-seven. Over or under budget? ... Over budget — you're getting only eighty-seven percent of value per unit spent.
+
+Three. Why can "fifty percent of budget spent" be misleading? ... Because spending isn't progress — you might be only thirty percent done; earned value separates the two.
+
+Next: handling change and issues without losing control.

@@ -1,0 +1,14 @@
+<h1>Practice Datasets</h1>
+<blockquote><p>Small CSV files in the <code>datasets/</code> folder, all from the course's running project — the office move — so your practice connects into one story. Open them in any spreadsheet. (Fictional data; no real company or personal information.)</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>File</th><th>What's in it</th><th>Use it for</th></tr></thead><tbody>
+<tr><td><code>wbs-tasks.csv</code></td><td>7 tasks with duration, predecessor, owner, and a critical-path flag.</td><td><a href="../lessons/02-scope-schedule.html#ep-6">Lesson 6</a> — lay out a <a href="../tools/gantt.html">Gantt chart</a> and trace the critical path.</td></tr>
+<tr><td><code>budget.csv</code></td><td>Cost lines with estimate vs actual-to-date (baseline 114,400).</td><td><a href="../lessons/02-scope-schedule.html#ep-7">Lesson 7</a> — build a <a href="../tools/budget.html">budget</a>; compute variance.</td></tr>
+<tr><td><code>risk-register.csv</code></td><td>7 risks with probability, impact, score and response.</td><td><a href="../lessons/03-risk-quality.html#ep-8">Lesson 8</a> — rank risks and plan responses in the <a href="../tools/risk-register.html">register</a>.</td></tr>
+</tbody></table></div>
+<h3>Try these</h3>
+<ol>
+<li><strong>Schedule from <code>wbs-tasks.csv</code>.</strong> Using the durations and predecessors, which tasks form the longest dependent chain? (That's the critical path — the file flags it so you can check.) Which task has float?</li>
+<li><strong>Budget from <code>budget.csv</code>.</strong> Add a variance column (estimate − actual). Which line is overrunning, and by how much? Is the total still within the 114,400 baseline?</li>
+<li><strong>Risk from <code>risk-register.csv</code>.</strong> Sort by score (probability × impact). What's the top risk, and is its response the right one of avoid/mitigate/transfer/accept?</li>
+</ol>
+<p>Answer key: the critical path is lease → design → build → IT → move-in (furniture &amp; packing have float); the fit-out line is overrunning (+6,000); the top risk is the fit-out delay (score 15), handled by avoid + mitigate.</p>

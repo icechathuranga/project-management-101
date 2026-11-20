@@ -1,0 +1,29 @@
+Lesson Seventeen. Capstone: plan a project end to end.
+
+Let's watch the whole life cycle work, once, start to finish — the office move, stitched together — and then you'll plan your own.
+
+We began with Initiate. A one-line idea, "we've outgrown this office", became a business case — over capacity, lease ending, lower cost-per-head — and a one-page charter: all eighty staff in the new Riverside office by the thirtieth of June, zero downtime; in scope the lease, fit-out, I T, move and comms; out of scope new furniture and hiring; sponsor, the chief operating officer. Stakeholders were mapped on a power-interest grid, and a communications plan was set.
+
+Then we planned. A work breakdown structure split the move into Premises, I T, Facilities, The Move, and People and comms. A Gantt chart revealed the critical path — lease, design, build fit-out, install I T, move in — with furniture running in parallel on float. Bottom-up estimates built a budget baseline of about a hundred and fourteen thousand, with ten percent contingency. A risk register ranked the threats — the top one, a fit-out delay stranding us past the lease start — with avoid and mitigate responses. And acceptance criteria defined "done" for the network and the fit-out.
+
+Then we executed. A kickoff aligned the team; a R A C I made roles unmistakable, with one Accountable person each. The fit-out and network were procured on fixed-price contracts, transferring the overrun risk. The uncertain floor-layout design ran as two-week sprints with the teams; everything else tracked on a Kanban board.
+
+Then we monitored and controlled. Weekly traffic-light status went to the sponsor — honestly amber in week four, when earned value flagged the fit-out running late and over, with a schedule index of zero point nine and a cost index of zero point eight-seven, early enough to add crews. A change request for a new kitchen was assessed — fifteen thousand and ten days — and deferred by the sponsor. Everything logged.
+
+Then we closed. The snag list was walked and cleared, formal acceptance signed, building and network documents handed to facilities and I T, and staff given their new-office guide. A lessons-learned session captured what to repeat — the fixed-price fit-out — and what to fix: start I T procurement earlier next time. The team was thanked; the project closed.
+
+Notice what made it work: a clear charter, an honest plan, deliberate communication, early warning from tracking, conscious change control, and a real close. The templates served that flow — they weren't the point.
+
+Now it's your turn. Take your project and walk it through the nine steps on the capstone page: charter, stakeholders, scope, schedule, budget, risks, roles and kickoff, control, and close. Tick each box as you go. When all nine are ticked, you haven't just learned project management — you've planned a real project, end to end, the way a professional would.
+
+From here, it's practice. Every project you run makes the next one sharper, especially if you capture the lessons. Welcome to the craft.
+
+Three last questions.
+
+One. What made the worked project succeed — the templates, or the flow? ... The flow — charter, honest plan, communication, tracking, change control, real close. The templates served it.
+
+Two. What's the single document that authorises a project? ... The sponsor-approved project charter.
+
+Three. What habit most improves your next project? ... Capturing and reusing lessons learned.
+
+That's the course. You can now take a project from a one-line idea to a signed-off, handed-over, lessons-captured close — with a plan, a team, and your eyes open. Go and run something. Well done.

@@ -1,0 +1,55 @@
+<h1>Gantt &amp; Critical Path — [your project]</h1>
+<blockquote><p>Covered in <a href="../lessons/02-scope-schedule.html#ep-6">Lesson 6</a>. Give each task a duration and its dependencies, lay the bars out on a timeline, then trace the longest dependent chain — the <strong>critical path</strong>. Protect it and you protect the deadline.</p></blockquote>
+<h3>Task list</h3>
+<div class="table-wrap"><table><thead><tr><th>Task</th><th>Duration</th><th>Depends on (predecessor)</th><th>On critical path?</th><th>Owner</th></tr></thead><tbody>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<p><strong>Critical path (longest dependent chain):</strong> ________________________________ &nbsp; <strong>Milestones:</strong> ____________</p>
+<p><strong>Spreadsheet tip:</strong> list tasks in rows, weeks in columns, and shade each task's cells from its start to its end. Try <code>datasets/wbs-tasks.csv</code> for ready-made tasks with durations and predecessors.</p>
+<h4>Worked example (office move)</h4>
+<figure class="fig"><div class="fig-wrap"><svg class="diagram" viewBox="0 0 680 290" role="img" aria-label="Gantt chart of the office move; the critical path is lease, design, build, IT, move-in.">
+  <g>
+    <line class="g-grid" x1="160" y1="34" x2="160" y2="250"></line>
+    <line class="g-grid" x1="214" y1="34" x2="214" y2="250"></line>
+    <line class="g-grid" x1="268" y1="34" x2="268" y2="250"></line>
+    <line class="g-grid" x1="322" y1="34" x2="322" y2="250"></line>
+    <line class="g-grid" x1="376" y1="34" x2="376" y2="250"></line>
+    <line class="g-grid" x1="430" y1="34" x2="430" y2="250"></line>
+    <line class="g-grid" x1="484" y1="34" x2="484" y2="250"></line>
+    <line class="g-grid" x1="538" y1="34" x2="538" y2="250"></line>
+    <line class="g-grid" x1="592" y1="34" x2="592" y2="250"></line>
+    <line class="g-grid" x1="646" y1="34" x2="646" y2="250"></line>
+  </g>
+  <text class="g-axis" x="187" y="26" text-anchor="middle">W1</text>
+  <text class="g-axis" x="241" y="26" text-anchor="middle">W2</text>
+  <text class="g-axis" x="295" y="26" text-anchor="middle">W3</text>
+  <text class="g-axis" x="349" y="26" text-anchor="middle">W4</text>
+  <text class="g-axis" x="403" y="26" text-anchor="middle">W5</text>
+  <text class="g-axis" x="457" y="26" text-anchor="middle">W6</text>
+  <text class="g-axis" x="511" y="26" text-anchor="middle">W7</text>
+  <text class="g-axis" x="565" y="26" text-anchor="middle">W8</text>
+  <text class="g-axis" x="619" y="26" text-anchor="middle">W9</text>
+  <text class="g-row" x="12" y="59">Sign lease</text>
+  <rect class="g-crit" x="160" y="48" width="54" height="18" rx="4"></rect>
+  <text class="g-row" x="12" y="89">Design fit-out</text>
+  <rect class="g-crit" x="214" y="78" width="108" height="18" rx="4"></rect>
+  <text class="g-row" x="12" y="119">Build fit-out</text>
+  <rect class="g-crit" x="322" y="108" width="216" height="18" rx="4"></rect>
+  <text class="g-row" x="12" y="149">IT &amp; network</text>
+  <rect class="g-crit" x="538" y="138" width="54" height="18" rx="4"></rect>
+  <text class="g-row" x="12" y="179">Furniture</text>
+  <rect class="g-bar" x="268" y="168" width="216" height="18" rx="4"></rect>
+  <text class="g-barlab" x="490" y="181">float</text>
+  <text class="g-row" x="12" y="209">Pack &amp; comms</text>
+  <rect class="g-bar" x="430" y="198" width="162" height="18" rx="4"></rect>
+  <path class="g-dep" d="M214 57 L214 87"></path>
+  <path class="g-dep" d="M322 87 L322 117"></path>
+  <path class="g-dep" d="M538 117 L538 147"></path>
+  <path class="g-dep" d="M592 147 L592 232 L604 232"></path>
+  <rect class="g-ms" x="596" y="226" width="14" height="14" rx="2" transform="rotate(45 603 233)"></rect>
+  <text class="g-mslab" x="618" y="237">Move-in</text>
+</svg></div><figcaption>Orange bars are the critical path — a slip on any delays move-in. Furniture and packing run in parallel with float. The diamond is the milestone.</figcaption></figure>

@@ -1,0 +1,8 @@
+id,task,duration_weeks,predecessor,owner,on_critical_path
+T1,Sign lease,1,-,PM,Yes
+T2,Design fit-out,2,T1,Facilities,Yes
+T3,Build fit-out,4,T2,Contractor,Yes
+T4,IT & network install,1,T3,IT lead,Yes
+T5,Order & stage furniture,4,T1,Facilities,No
+T6,Pack & staff comms,3,T1,PM,No
+T7,Move-in weekend,1,T4,PM,Yes

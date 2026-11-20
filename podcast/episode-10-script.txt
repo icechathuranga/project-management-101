@@ -1,0 +1,25 @@
+Lesson Ten. Leading the team: kickoff, R A C I, and meetings.
+
+A plan doesn't execute itself; a team does. And here's a truth that surprises new project managers: you usually have responsibility without authority. You're accountable for the result, but the people doing the work often don't report to you. You can't order them; you have to lead them. That means clarity, trust, and removing obstacles — not command-and-control.
+
+Start with a kickoff meeting. Its job isn't status — it's alignment and energy. Everyone hears the same thing at the same time: why this project matters, what success looks like, who's who, how we'll work together, and the first milestones. A good kickoff turns a list of names into a team pointed the same way. Skip it, and people start with different pictures in their heads.
+
+Then make roles unmistakable with a R A C I matrix — a grid of tasks against people, where each cell gets one of four letters. R, for Responsible: does the work. A, for Accountable: owns the outcome and signs it off — and the golden rule is exactly one A per task; two A's means nobody's truly accountable. C, for Consulted: asked for input beforehand, two-way. And I, for Informed: told after, one-way.
+
+So for the network cutover, the project manager might be Accountable, the I T lead Responsible, facilities Consulted, and the sponsor Informed. R A C I looks bureaucratic until the first time two people each thought the other was handling something. It kills the "I assumed you had it" failure dead. Build it once, early; it saves a dozen arguments.
+
+Finally, meetings people don't dread. Meetings are where project-management time goes to die if you let them. Three rules rescue them. Every meeting has a purpose and an agenda, sent in advance. The right — and minimum — people attend. And it ends with decisions and actions, each with an owner and a date. "We discussed it" is not an outcome. Default to the shortest meeting that does the job, and kill recurring meetings that have stopped earning their place.
+
+Here's the leadership core. On a small project, leading mostly means three humble things done relentlessly: make sure everyone knows what they're doing, clear the obstacles in their way — that's your job, not theirs — and keep morale up by noticing good work. You don't need charisma. You need consistency and follow-through.
+
+For your exercise: for five or six key tasks and the people involved, assign R, A, C, or I — and check the golden rule: exactly one A per task. Then write a three-line agenda for your kickoff meeting.
+
+Now, three quick questions.
+
+One. In R A C I, how many people are Accountable for a task? ... Exactly one — otherwise nobody is truly accountable.
+
+Two. What's the main job of a kickoff meeting? ... Alignment and energy — everyone hears the same why, success definition, roles, and first steps.
+
+Three. How should every meeting end? ... With clear decisions and actions, each having an owner and a due date.
+
+Next: keeping everyone aligned while the work is underway.

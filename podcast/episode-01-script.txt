@@ -1,0 +1,25 @@
+Lesson One. What a project is, and what a project manager does.
+
+Let's start with the word itself, because it gets used for everything. A project is a temporary effort to create a unique result. Those two words do a lot of work. Temporary means it has a start and an end — when the result exists, the project is over. Unique means you're making something that didn't exist before: a new office, a new website, an event, a product.
+
+That's what separates a project from business-as-usual, sometimes called operations — the ongoing, repeating work of running things: paying salaries every month, answering support tickets, keeping the lights on. Operations is a tap you leave running. A project is a journey with a destination. Moving to a new office is a project. Working in that office afterwards is operations.
+
+So what does a project manager — the P M — actually do? Usually not the hands-on work; the P M rarely wires the network or paints the walls. The job is to make sure the right work happens, in the right order, by the right people, so the result arrives. Plan it, line up the people and the money, keep everyone pointed the same way, watch for trouble, remove obstacles, and steer. And here's the part that surprises newcomers: most of the job is communication. A project manager spends the majority of their time talking, listening, and keeping information flowing to the right people.
+
+Now the single most useful idea in all of project management: the triple constraint, also called the iron triangle. Every project is pulled by three forces that trade off against each other. Scope — how much you're making. Time — the schedule. And cost — the budget. And in the middle sits quality. The iron rule is: you can't change one without affecting the others. Want it faster? You'll pay more, cut scope, or lose quality. Want more scope? It'll cost more or take longer. There is no free corner. The craft of the P M is managing those trade-offs out loud, with the sponsor, instead of quietly sacrificing quality when the deadline won't move. When someone says "we need it two weeks sooner, same budget, same features", the triangle is how you explain, calmly, what has to give.
+
+Finally: what does success even mean? Beginners say "on time and on budget". That's necessary, but it's not enough. A project can land on time and on budget and still be useless, because nobody wanted the thing it built. Real success has two layers. Delivery success — you built the agreed scope, on time, on budget, at the right quality. And outcome success — it actually delivered the benefit it was for. A new office finished on time but so cramped the team hates it is a delivery success and an outcome failure. Keep your eye on the benefit, not just the deadline.
+
+Throughout this course we'll plan one ordinary project: relocating a company to a new office. It's temporary, it's unique, and it has a clear benefit — more room, lower rent, a better location. You'll watch it grow from a one-line idea into a full plan, and then you'll plan one of your own.
+
+For your exercise: pick a real project you could run — a move, an event, a launch, a renovation. Write one sentence each for its scope, its time, and its cost. Then write the benefit: what good thing happens because this project exists?
+
+Now, three quick questions. I'll pause after each.
+
+One. What two words define a project? ... Temporary — it has an end — and unique — it creates something new.
+
+Two. Name the three corners of the triple constraint. ... Scope, time and cost, with quality in the middle.
+
+Three. A project finished on time and on budget, but nobody uses the result. Was it a success? ... A delivery success, but an outcome failure — it didn't deliver the benefit.
+
+That's Lesson One. Next, the shape every project follows, and the big approaches — waterfall and agile.

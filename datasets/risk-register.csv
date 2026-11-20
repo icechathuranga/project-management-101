@@ -1,0 +1,8 @@
+id,risk,probability_1_5,impact_1_5,score,response,owner
+1,"If fit-out contractor is delayed, build finishes late, so move-in slips past lease start",3,5,15,Avoid + Mitigate,PM
+2,"If network cutover fails, staff cannot work on day one",2,5,10,Mitigate,IT lead
+3,"If furniture delivery is late, desks not ready for move-in",2,3,6,Transfer (penalty clause),Facilities
+4,"If key staff are on leave during the move, support is thin",3,2,6,Mitigate,PM
+5,"If removal damages equipment, replacement cost and delay",2,4,8,Transfer (insurance),Facilities
+6,"If staff resist the new location, morale and attendance dip",2,3,6,Mitigate (comms),HR
+7,"If budget contingency is exhausted early, later risks unfunded",2,4,8,Accept + monitor,Sponsor

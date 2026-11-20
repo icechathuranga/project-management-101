@@ -1,0 +1,25 @@
+Lesson Six. Scheduling: dependencies, critical path, and the Gantt chart.
+
+You have a list of work packages. Scheduling turns that list into a timeline by answering two questions for each: how long will it take — the duration — and what must happen before it — the dependencies.
+
+Dependencies are the order constraints. You can't design the fit-out before you've signed the lease. You can't install the network before the fit-out is built. You can't move in before the network works. The most common type is called finish-to-start: task B can't start until task A finishes. Mapping dependencies is what turns a flat list into a network of "this, then that".
+
+Once you have durations and dependencies, a beautiful thing appears: the critical path. This is the longest chain of dependent tasks through the project — and therefore the shortest possible time the whole project can take. Here's the key insight for a new project manager: tasks on the critical path have no slack. If any one of them slips a day, the whole project ends a day later. Tasks off the critical path have float — slack — they can slip a bit without moving the end date. Knowing which tasks are critical tells you exactly where to focus: protect the critical path, and you protect the deadline.
+
+For the move, the critical path runs: sign lease, then design the fit-out, then build the fit-out, then install I T, then move in. Ordering the furniture runs alongside with float — if it's a few days late, nobody notices, as long as it beats move day. But if the fit-out slips, everything after it slips. That's where you'd spend your worry.
+
+The classic way to see all this is the Gantt chart, invented by Henry Gantt around nineteen ten to nineteen fifteen, and still the workhorse of project scheduling. Picture a chart with the tasks listed down the left side, and time running in weeks across the top. Each task is a horizontal bar, placed where it starts and stretched to where it ends. So "sign lease" is a short bar in week one. "Design fit-out" is a bar across weeks two and three, starting right after the lease. "Build fit-out" is a longer bar across weeks four to seven. "Install I T" sits in week eight, and "move in" is a milestone marker in week nine. Meanwhile "order furniture" runs as a parallel bar across the middle weeks, finishing with room to spare — that gap is its float. Seeing it laid out this way, the staircase of the critical path is obvious at a glance, and so is the slack on everything else.
+
+Two more scheduling ideas. A milestone is a zero-duration marker of something important — move-in day, lease signed — a useful checkpoint to report against. And resist the urge to pad every single task "to be safe"; hidden padding everywhere makes a schedule nobody believes. Estimate honestly — that's next lesson — and manage risk deliberately instead.
+
+For your exercise: give each work package a duration, and list what must come before it. Lay the bars out, then trace the longest dependent chain — that's your critical path. Mark one or two milestones. There's a ready-made task file in the datasets folder to practise on.
+
+Now, three quick questions.
+
+One. What is the critical path, and why does it matter? ... The longest chain of dependent tasks — it sets the shortest possible duration, so a slip on it delays the whole project.
+
+Two. A task has three days of float. What does that mean? ... It can slip up to three days without moving the project's end date; it's not on the critical path.
+
+Three. What does a Gantt chart show? ... Tasks as horizontal bars against a timeline — when each starts, ends, and overlaps.
+
+Next: estimating honestly, and building the budget.

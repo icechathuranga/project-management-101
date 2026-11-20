@@ -1,0 +1,25 @@
+Lesson Eleven. Keeping everyone aligned: status and communication.
+
+During execution, the project manager's main product is the flow of information — keeping everyone accurately informed so good decisions get made and nobody's surprised. The workhorse is the status report: a short, regular update to stakeholders, following the communications plan you made earlier.
+
+Keep it short and scannable. A reliable format fits on a screen: an overall status using a traffic light — red, amber, or green, often called R A G; progress since last time; what's coming next; the top risks and issues; and any decisions or help needed.
+
+The traffic light is the bit executives actually read, so be honest with it. Green means on track for scope, time and cost. Amber means at risk — a problem you're managing that may need help or decisions. Red means off track — a baseline will be missed without intervention. The cardinal sin is what people call "watermelon" reporting: green on the outside, red on the inside. A project reported green that's secretly in trouble robs everyone of the chance to help while help is still cheap. Report amber the moment you're genuinely worried; it's a request for support, not an admission of failure.
+
+Tailor the frequency and depth to the audience — that's what the power-interest grid was for. The sponsor wants a half-page weekly. The team wants a quick daily or twice-weekly sync. All-staff want a cheerful monthly update with a move-day countdown. Match the channel to the message too: routine status by email or dashboard; bad news and big decisions by a call or in person, never by surprise email.
+
+Two execution habits worth naming. First, manage stakeholders actively — don't just report to them. Check in with the quiet-but-powerful ones, keep the sponsor's confidence topped up, and spend real time with whoever's wobbling. Second, protect the team from noise. Part of leading is absorbing the chaos, the questions and the politics flowing downward, so your people can actually work. A manager who passes every panic straight to the team gets a panicked team.
+
+And over-communicate upward. If in doubt, tell the sponsor. The information that feels too small to mention is often exactly what they needed to hear. Trust is built in quiet weekly updates — so that when you need to report amber, you've got credibility in the bank.
+
+For your exercise: write a status report for your project as if a week in — pick an honest traffic-light status, list progress, what's next, and your top two risks. Then note which stakeholders get it, and how often.
+
+Now, three quick questions.
+
+One. What does an amber status really signal? ... At-risk — a problem you're managing that may need help or decisions; it's a request for support, not failure.
+
+Two. What's "watermelon" reporting, and why is it dangerous? ... Reporting green while actually red — it denies everyone the chance to help while help is still cheap.
+
+Three. How do you decide a stakeholder's report frequency and depth? ... From the power-interest grid — manage-closely groups get rich, frequent updates; others get less.
+
+Next: a working taste of agile — sprints, the backlog, and the board.

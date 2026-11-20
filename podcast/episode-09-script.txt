@@ -1,0 +1,29 @@
+Lesson Nine. Quality and procurement basics.
+
+Two quieter planning topics that prevent nasty surprises at the end.
+
+First, quality. In project terms, quality isn't "gold-plated" or "the best possible" — it's fit for purpose: the deliverable meets the agreed requirements. The enemy here is the unspoken expectation. The sponsor pictures one thing, the contractor builds another, and nobody finds out until handover, when it's expensive to fix. The fix is to agree, in writing, acceptance criteria up front: the specific, checkable conditions a deliverable must meet to be accepted. "The network is done" is an argument waiting to happen. "Every desk has a working wired connection at one gigabit, and Wi-Fi coverage above a set signal strength in all rooms, tested and signed off" is a fact you can verify. Write acceptance criteria while planning, not while arguing.
+
+Two terms worth separating. Quality assurance is about the process — are we working in a way that tends to produce good results? Good suppliers, reviews, standards. Quality control is about the product — inspecting the actual deliverable against its criteria: testing the network, walking the finished fit-out with a snag list. You need both: a good process, and a real inspection before you accept.
+
+Second, procurement — how you bring in outside goods and services, and most projects buy something. It starts with a make-or-buy decision: do we do this in-house or hire it out? We'll build the communications plan ourselves; we'll buy the fit-out and the removals, because they're specialist. When you buy, a few essentials.
+
+Get competitive quotes. A request for quotation to two or three vendors protects you on price and quality. For the fit-out — your biggest cost — three quotes is non-negotiable.
+
+Pick the contract type deliberately, because it decides who carries the risk. A fixed-price contract puts overrun risk on the vendor — great when the scope is clear, like a defined fit-out. A time-and-materials contract puts it on you — sometimes necessary when scope is fuzzy, but watch it closely. This links straight back to risk transfer.
+
+Write down what "good" looks like — the same acceptance criteria — into the contract, so "done" is defined before work starts. And manage the vendor like a stakeholder: regular contact, clear expectations, no surprises. A contractor who feels like a partner will warn you about a slip; one who feels like an adversary will hide it until it's a crisis.
+
+Quality and procurement share one lesson: define "done" in writing, in advance. Most end-of-project disasters — the deliverable nobody's happy with, the vendor bill nobody expected — trace back to a definition everyone assumed and nobody wrote down.
+
+For your exercise: for two deliverables of your project, write concrete acceptance criteria — checkable, not vague. Then list what you'd buy versus build, and for your biggest purchase, decide a contract type and say who carries the overrun risk.
+
+Now, three quick questions.
+
+One. What does "quality" mean in project terms? ... Fit for purpose — meeting the agreed requirements — not the most elaborate possible version.
+
+Two. Why agree acceptance criteria up front? ... So "done" is defined and checkable before work starts, avoiding end-of-project arguments.
+
+Three. Which contract type puts overrun risk on the vendor? ... Fixed-price, best when scope is clear; time-and-materials puts it on you.
+
+Next module: execution — where the plan meets people.

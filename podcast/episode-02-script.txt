@@ -1,0 +1,31 @@
+Lesson Two. The project life cycle, and the big approaches.
+
+Almost every project moves through the same five stages — the project life cycle. Learn these once and the whole course has a skeleton.
+
+Phase one, Initiate: should we do this, and what is it? You produce a business case, a project charter, and a map of your stakeholders. Phase two, Plan: how will we do it? Scope, schedule, budget, risks. Phase three, Execute: do the work and lead the team. Phase four, Monitor and control: are we on track? — and this one runs alongside execution, not after it. And phase five, Close: are we done, and what did we learn? Handover, acceptance, lessons learned.
+
+A subtlety worth holding: the phases overlap and loop. Monitoring runs throughout execution. Planning never fully stops — you re-plan as reality teaches you things. The tidy list is a map, not a straight railway.
+
+Now, how you move through that cycle splits into two big families, and knowing the difference is one of the most valuable things a new project manager can learn.
+
+The first is predictive, often called waterfall. You plan the whole thing up front in detail, then execute the plan stage by stage, each flowing into the next like a waterfall. It suits projects where the end is well understood and unlikely to change — building a bridge, moving an office, running a conference. You can specify it, so you plan it, so you build it. The risk: if the requirements do change midway, a big up-front plan is expensive to rework.
+
+The second is agile. Instead of one big plan, you work in short cycles — often called iterations or sprints — delivering a small, usable slice each time, getting feedback, and adjusting. It suits projects where the end is fuzzy or likely to change — most software, new products, anything exploratory. The Agile Manifesto, written by seventeen software practitioners in two thousand and one, captured the spirit: value working results and responding to change over rigid plans and heavy documentation. Agile isn't "no planning" — it's planning little and often, close to the work.
+
+And in real life, most teams land somewhere in between — hybrid. Predictive for the parts you understand, like the office lease and the fit-out schedule; agile for the parts you don't, like designing the new floor layout with the teams who'll use it. Don't be dogmatic. Fit the approach to the work.
+
+You'll also hear named frameworks and standards. Don't be intimidated — they're structured versions of the same cycle. P M B O K is the Project Management Body of Knowledge, from the Project Management Institute, founded in nineteen sixty-nine; its guide was first published in nineteen ninety-six, and it's the reference behind the well-known P M P certification. PRINCE2 is a process-based method popular in the U K and in governments. And Scrum is the most popular agile framework — short sprints, a prioritised backlog, and a few defined roles and meetings, which we'll use hands-on later.
+
+You don't need to memorise frameworks to run a good project. Learn the five phases, and the two families — predictive versus agile — and you can read any of them.
+
+For your exercise: for the project you chose last time, decide — is the end-result well understood, which leans predictive, or likely to change, which leans agile — or a mix? Jot one reason. Then sketch the five phases down a page; that's the skeleton you'll fill in as the course goes.
+
+Now, three quick questions.
+
+One. Name the five life-cycle phases. ... Initiate, Plan, Execute, Monitor and control, and Close.
+
+Two. When does predictive, or waterfall, fit better than agile? ... When the end-result is well understood and unlikely to change, so you can plan it fully up front.
+
+Three. Is agile "no planning"? ... No — it's planning little and often, close to the work, adjusting as you learn.
+
+That's the foundations. Next module: Initiate — turning a one-line idea into a charter everyone has signed up to.
