@@ -169,9 +169,50 @@ function wireAudio(){
 }
 
 /* ---- boot ---- */
+/* ---- play all: chain episodes, auto-advance ---- */
+function wirePlayAll(){
+  var btn=document.getElementById("play-all"); if(!btn) return;
+  var auds=Array.prototype.slice.call(document.querySelectorAll("audio"));
+  var bar=btn.closest(".pod-playbar");
+  if(!auds.length){ if(bar) bar.hidden=true; return; }
+  var now=document.getElementById("now-playing");
+  var active=false, idx=0;
+  function label(a){
+    var ep=a.closest(".pod-ep");
+    var n=ep&&ep.querySelector(".pod-num"), t=ep&&ep.querySelector(".pod-title");
+    return (n?n.textContent.trim()+" · ":"")+(t?t.textContent.trim():"Episode");
+  }
+  function playable(a){ return !(a.error||a.networkState===3); }
+  function show(on){
+    active=on;
+    btn.textContent=on?"⏸  Pause":"▶  Play all episodes";
+    btn.setAttribute("aria-pressed",on?"true":"false");
+    btn.classList.toggle("is-playing",on);
+    if(now) now.hidden=!on;
+  }
+  function only(cur){ for(var k=0;k<auds.length;k++){ if(auds[k]!==cur && !auds[k].paused) auds[k].pause(); } }
+  function playAt(i){
+    while(i<auds.length && !playable(auds[i])) i++;
+    if(i>=auds.length){ show(false); if(now) now.textContent=""; idx=0; return; }
+    idx=i; var a=auds[i]; only(a);
+    if(now) now.textContent="Now playing — "+label(a);
+    try{ a.scrollIntoView({behavior:"smooth",block:"center"}); }catch(e){}
+    var p=a.play(); if(p&&p.catch) p.catch(function(){ show(false); });
+  }
+  for(var i=0;i<auds.length;i++){ (function(a,i){
+    a.addEventListener("ended",function(){ if(active) playAt(i+1); });
+    a.addEventListener("play",function(){ idx=i; only(a); if(active&&now) now.textContent="Now playing — "+label(a); });
+    a.addEventListener("pause",function(){ if(active && !a.ended && idx===i) show(false); });
+  })(auds[i],i); }
+  btn.addEventListener("click",function(){
+    if(active){ if(auds[idx]) auds[idx].pause(); show(false); }
+    else { show(true); playAt(idx); }
+  });
+}
+
 function init(){
   wireTheme(); renderHub(); syncWeekBoxes(); refreshModuleCounts(); updateBar();
-  renderContinue(); recordVisit(); persistChecks(); wireReset(); markNav(); wireAudio();
+  renderContinue(); recordVisit(); persistChecks(); wireReset(); markNav(); wireAudio(); wirePlayAll();
 }
 if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else init();
 })();

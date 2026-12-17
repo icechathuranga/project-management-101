@@ -263,7 +263,8 @@ def build_podcast():
             '<p>Every lesson of the course as an audio episode — listen on the go, then open the '
             'lesson to do the exercise. Each episode is the lesson rewritten for the ear, read by '
             'a natural neural voice. Episodes that aren’t generated yet show as '
-            '<strong>coming soon</strong> and start playing automatically once added.</p>']
+            '<strong>coming soon</strong> and start playing automatically once added.</p>',
+            '<div class="pod-playbar"><button class="btn primary" id="play-all" type="button" aria-pressed="false">▶&nbsp; Play all episodes</button><span class="pod-nowplaying" id="now-playing" hidden></span></div>']
     rows.append('<div class="pod-group"><h3>Welcome</h3>'
                 '<div class="pod-ep"><div class="pod-head"><span class="pod-num">Intro</span>'
                 '<a class="pod-title" href="lessons/00-foundations.html">Welcome &amp; how the course works</a></div>'

@@ -272,3 +272,9 @@ footer{padding-block:32px 44px; color:var(--muted); font-size:13px; border-top:1
   .brand .label{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important; scroll-behavior:auto!important}}
+
+/* ---- podcast: play all ---- */
+.pod-playbar{display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; margin:2px 0 26px}
+.pod-playbar #play-all{cursor:pointer}
+.pod-playbar #play-all.is-playing{background:var(--surface); color:var(--accent-ink); border-color:color-mix(in srgb,var(--accent) 45%,var(--border))}
+.pod-nowplaying{font-family:"Space Grotesk",sans-serif; font-weight:600; font-size:13px; color:var(--accent-ink); min-width:0; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
